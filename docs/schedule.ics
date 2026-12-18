@@ -14,24 +14,4 @@ TZOFFSETTO:+0700
 TZNAME:+07
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:cdd3d5cf1eb1ce2b407f093747e8aa6d0093fdc6@ngok-schedule
-DTSTAMP:20261217T215722Z
-DTSTART;TZID=Asia/Novosibirsk:20261203T104000
-DTEND;TZID=Asia/Novosibirsk:20261203T121000
-SUMMARY:Общая и социальная психология (Лек)
-LOCATION:онлайн 12
-DESCRIPTION:Дерюгина Ольга Игоревна\n01.26.Р.ИИ.Г
- Д.ОФ.9-НСК
-END:VEVENT
-BEGIN:VEVENT
-UID:36af4debad67a3a0ba1b869cbb5305af1414f7ba@ngok-schedule
-DTSTAMP:20261217T215722Z
-DTSTART;TZID=Asia/Novosibirsk:20261203T090000
-DTEND;TZID=Asia/Novosibirsk:20261203T103000
-SUMMARY:Административное право (Лек)
-LOCATION:онлайн
-DESCRIPTION:Минина Ирина Николаевна\n01.26.Р.ИИ.Г
- Д.ОФ.9-НСК
-END:VEVENT
 END:VCALENDAR
